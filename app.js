@@ -520,7 +520,7 @@ const views = {
     return `<a href="#more" class="small">‹ 更多</a><h1>ℹ️ 關於 ${APP_NAME}</h1>
     <div class="card small"><h2>安裝到主畫面</h2>
       <p><b>iPhone</b>：用 Safari 開啟 → 分享按鈕 →「加入主畫面」。<br><b>Android</b>：Chrome 選單 →「安裝應用程式」。<br><b>電腦</b>：Chrome / Edge 網址列右側的安裝圖示。</p>
-      <p>安裝後可離線使用。</p></div>
+      <p>安裝後可離線使用：只要在<b>手機行動網路</b>（4G/5G）或家裡網路下開過一次，之後在醫院、公司等會封鎖網站的 Wi-Fi 下也能照常開啟與記帳（資料本來就只存在手機裡）。</p></div>
     <div class="card small"><h2>防漏記機制一覽</h2><ul>
       <li>Apple Pay 交易自動化、通知/簡訊/Email 解析、Android 分享</li>
       <li>電子發票載具 CSV 匯入、紙本發票 QR 掃描，並自動與刷卡紀錄去重合併</li>
@@ -530,7 +530,7 @@ const views = {
       <li>每日提醒（行事曆）、帳戶餘額對帳找差額、週期帳單自動入帳</li>
       <li>常用消費一鍵記、分類自動學習</li>
     </ul></div>
-    <div class="card small muted">版本 1.0 · 資料只存在你的裝置 · QR 解碼使用 jsQR（Apache-2.0）</div>`;
+    <div class="card small muted">版本 1.0.1 · 資料只存在你的裝置 · QR 解碼使用 jsQR（Apache-2.0）</div>`;
   },
 };
 function greeting() { const h = new Date().getHours(); return (h < 5 ? '夜深了' : h < 11 ? '早安' : h < 14 ? '午安' : h < 18 ? '下午好' : '晚安') + ' 👋'; }
