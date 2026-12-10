@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>帳不漏 – 一筆都不漏的記帳本</title>
+<meta name="description" content="自動偵測刷卡、電子支付、電子發票，一筆都不漏的記帳 PWA">
+<meta name="theme-color" content="#0f9d76">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="帳不漏">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <nav class="side" id="nav">
+    <div class="brand"><img src="icons/icon.svg" alt=""><span>帳不漏</span></div>
+    <a href="#home" data-route="home"><span class="ic">🏠</span><span>總覽</span></a>
+    <a href="#list" data-route="list"><span class="ic">📒</span><span>明細</span></a>
+    <button class="fab-nav" data-act="add" aria-label="記一筆">＋</button>
+    <a href="#inbox" data-route="inbox"><span class="ic">📥</span><span>收件匣</span><b class="badge" id="inboxBadge" hidden></b></a>
+    <a href="#report" data-route="report"><span class="ic">📊</span><span>報表</span></a>
+    <a href="#more" data-route="more"><span class="ic">⚙️</span><span>更多</span></a>
+  </nav>
+  <main id="view" tabindex="-1"></main>
+</div>
+<div id="sheet" class="sheet" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<input type="file" id="filePick" hidden>
+<script src="vendor/jsQR.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
